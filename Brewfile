@@ -5,7 +5,6 @@ tap "grishka/grishka"
 tap "hashicorp/tap"
 tap "localazy/tools"
 tap "mongodb/brew", trusted: true
-tap "nrlquaker/createzap", trusted: true
 tap "polydice/polydice"
 tap "txchen/tap"
 brew "act"
