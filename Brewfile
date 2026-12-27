@@ -1,21 +1,15 @@
 tap "aws/tap"
 tap "dbt-labs/dbt"
-tap "dtan4/tools"
 tap "github/gh"
 tap "grishka/grishka"
 tap "hashicorp/tap"
 tap "localazy/tools"
-tap "mongodb/brew"
+tap "mongodb/brew", trusted: true
 tap "nrlquaker/createzap"
 tap "polydice/polydice"
-tap "puma/puma"
-tap "statping/statping"
-tap "thoughtbot/formulae"
 tap "tw93/tap"
 tap "txchen/tap"
-tap "weaveworks/tap"
 brew "act"
-brew "amazon-ecs-cli"
 brew "antidote"
 brew "aws-es-proxy"
 brew "awscli"
@@ -32,6 +26,7 @@ brew "csvq"
 brew "ctags"
 brew "duckdb"
 brew "easyengine"
+brew "eksctl"
 brew "pango"
 brew "tesseract"
 brew "ffmpeg-full", link: true
@@ -39,7 +34,7 @@ brew "firebase-cli"
 brew "fzf"
 brew "gh"
 brew "git"
-brew "git-flow-avh"
+brew "git-flow-next"
 brew "git-lfs"
 brew "glab"
 brew "gnupg"
@@ -66,7 +61,6 @@ brew "mysql@8.4", restart_service: :changed, link: true
 brew "neovim"
 brew "opencc"
 brew "opensearch", restart_service: :changed
-brew "openssl@1.1"
 brew "tmux"
 brew "overmind"
 brew "pipenv"
@@ -75,6 +69,7 @@ brew "pkgconf"
 brew "portaudio"
 brew "postgresql@17", restart_service: :changed, link: true
 brew "postgresql@18"
+brew "rcm"
 brew "re2c"
 brew "reattach-to-user-namespace"
 brew "redis", restart_service: :changed
@@ -92,18 +87,13 @@ brew "yamlfmt"
 brew "yt-dlp"
 brew "zellij"
 brew "zsh"
-brew "aws/tap/copilot-cli"
-brew "dtan4/tools/k8sec"
-brew "hashicorp/tap/packer"
-brew "hashicorp/tap/terraform"
-brew "localazy/tools/localazy"
+brew "aws/tap/copilot-cli", trusted: true
+brew "hashicorp/tap/packer", trusted: true
+brew "hashicorp/tap/terraform", trusted: true
+brew "localazy/tools/localazy", trusted: true
 brew "mongodb/brew/mongodb-community"
-brew "polydice/polydice/aws-ecs-utils"
-brew "puma/puma/puma-dev"
-brew "statping/statping/statping"
-brew "thoughtbot/formulae/rcm"
+brew "polydice/polydice/aws-ecs-utils", trusted: true
 brew "tw93/tap/mole"
-brew "weaveworks/tap/eksctl"
 cask "1password"
 cask "1password-cli"
 cask "android-platform-tools"
@@ -142,7 +132,7 @@ cask "jump-desktop-connect"
 cask "karabiner-elements"
 cask "kiro"
 cask "kiro-cli"
-cask "kiro-crew"
+cask "kirocrew"
 cask "kobo"
 cask "local"
 cask "macwhisper"
@@ -192,13 +182,12 @@ cask "zed"
 cask "zoom"
 mas "1Password for Safari", id: 1569813296
 mas "AURGA Viewer", id: 1523824678
-mas "Keynote", id: 409183694
+mas "Keynote", id: 361285480
 mas "LINE", id: 539883307
 mas "MarkChart", id: 6475648822
-mas "Numbers", id: 409203825
-mas "Pages", id: 409201541
+mas "Numbers", id: 361304891
+mas "Pages", id: 361309726
 mas "Pixelmator Pro", id: 1289583905
 mas "Reeder", id: 1529448980
 mas "Save to Reader", id: 1640236961
-mas "TestFlight", id: 899247664
 mas "Things", id: 904280696
