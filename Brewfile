@@ -5,9 +5,8 @@ tap "grishka/grishka"
 tap "hashicorp/tap"
 tap "localazy/tools"
 tap "mongodb/brew", trusted: true
-tap "nrlquaker/createzap"
+tap "nrlquaker/createzap", trusted: true
 tap "polydice/polydice"
-tap "tw93/tap"
 tap "txchen/tap"
 brew "act"
 brew "antidote"
@@ -55,6 +54,7 @@ brew "libxml2"
 brew "mas"
 brew "meilisearch"
 brew "memcached", restart_service: :changed
+brew "mole"
 brew "mosh"
 brew "mysql-client@8.0"
 brew "mysql@8.4", restart_service: :changed, link: true
@@ -93,7 +93,6 @@ brew "hashicorp/tap/terraform", trusted: true
 brew "localazy/tools/localazy", trusted: true
 brew "mongodb/brew/mongodb-community"
 brew "polydice/polydice/aws-ecs-utils", trusted: true
-brew "tw93/tap/mole"
 cask "1password"
 cask "1password-cli"
 cask "android-platform-tools"
